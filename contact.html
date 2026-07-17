@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Get in touch with Glamor. Fill out our contact form, find our flagship store location in Beverly Hills, or access customer support hours and email.">
+    <title>Contact Us — Glamor</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header class="header">
+            <i class="fas fa-bars" id="menu-toggle"></i>
+
+            <h1 style="cursor: pointer;" onclick="window.location.href='index.html'">Glamor</h1>
+
+            <nav class="desktop-nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="shop.html" class="nav-link">Shop</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <div class="wishlist-icon-container" id="wishlist-toggle">
+                    <i class="far fa-heart"></i>
+                    <span class="wishlist-badge" id="wishlist-count-desktop">0</span>
+                </div>
+                <div class="cart-icon-container" id="cart-toggle">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-badge" id="cart-count">0</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="content-wrap">
+            <main>
+                <!-- Contact Section -->
+                <section class="contact-section">
+                    
+                    <!-- Intro Header -->
+                    <div style="text-align: center; margin-bottom: 3.5rem;">
+                        <h2 style="font-size: 1.8rem; font-weight: 600; margin-bottom: 0.5rem; letter-spacing: 0.5px;">Get in Touch</h2>
+                        <p style="color: var(--secondary-text); font-size: 0.95rem;">Have questions about our ingredients or your order? We'd love to help.</p>
+                    </div>
+
+                    <!-- Contact Page Grid -->
+                    <div class="contact-grid">
+                        
+                        <!-- Left Column: Info Card & Map -->
+                        <div class="contact-info-container">
+                            <div class="contact-info-card">
+                                <h3>Contact Details</h3>
+                                
+                                <!-- Address -->
+                                <div class="info-item">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <div class="info-details">
+                                        <h4>Flagship Boutique</h4>
+                                        <p>Plot No. 12, Ground Floor, Lokhandwala Complex, Andheri West, Mumbai, Maharashtra 400053</p>
+                                    </div>
+                                </div>
+
+                                <!-- Phone -->
+                                <div class="info-item">
+                                    <i class="fas fa-phone-alt"></i>
+                                    <div class="info-details">
+                                        <h4>Phone & Support</h4>
+                                        <p><a href="tel:+912255501990">+91 22 5550 1990</a></p>
+                                    </div>
+                                </div>
+
+                                <!-- Email -->
+                                <div class="info-item">
+                                    <i class="fas fa-envelope"></i>
+                                    <div class="info-details">
+                                        <h4>Email Support</h4>
+                                        <p><a href="mailto:hello@glamor.in">hello@glamor.in</a></p>
+                                    </div>
+                                </div>
+
+                                <!-- Hours -->
+                                <div class="info-item">
+                                    <i class="fas fa-clock"></i>
+                                    <div class="info-details">
+                                        <h4>Store Hours</h4>
+                                        <p>Mon - Sat: 10:00 AM - 7:00 PM<br>Sun: 11:00 AM - 5:00 PM</p>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <!-- Embedded Google Map -->
+                            <div class="map-container">
+                                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3769.124505330364!2d72.8236746761066!3d19.13505435013063!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b613e7ebd897%3A0x7d6dfef55c4d054d!2sLokhandwala%20Complex%2C%20Andheri%20West%2C%20Mumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" allowfullscreen="" loading="lazy"></iframe>
+                            </div>
+                        </div>
+
+                        <!-- Right Column: Interactive Form -->
+                        <div class="contact-form-container">
+                            <h3>Write to Us</h3>
+                            <form class="contact-form" id="contact-form" novalidate>
+                                
+                                <!-- Name Input -->
+                                <div class="form-group">
+                                    <label for="form-name">Full Name</label>
+                                    <input type="text" id="form-name" class="form-input" placeholder="e.g. Anjali Sharma" required>
+                                    <span class="form-error">Please enter your name</span>
+                                </div>
+
+                                <!-- Email Input -->
+                                <div class="form-group">
+                                    <label for="form-email">Email Address</label>
+                                    <input type="email" id="form-email" class="form-input" placeholder="Enter your email address" required>
+                                    <span class="form-error">Please enter a valid email address</span>
+                                </div>
+
+                                <!-- Message Input -->
+                                <div class="form-group">
+                                    <label for="form-message">Your Message</label>
+                                    <textarea id="form-message" class="form-textarea" placeholder="How can our care team assist you?" required></textarea>
+                                    <span class="form-error">Message must be at least 5 characters long</span>
+                                </div>
+
+                                <button type="submit" class="form-submit-btn">Send Message</button>
+                            </form>
+                        </div>
+
+                    </div>
+                </section>
+            </main>
+
+            <!-- Footer -->
+            <footer class="footer">
+                <div class="footer-content">
+                    <div class="footer-column">
+                        <h3>Glamor</h3>
+                        <p>Elevate your natural beauty with our organic, cruelty-free, premium cosmetics collection crafted for radiant, healthy skin.</p>
+                        <div class="footer-socials">
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+                            <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Shop</h4>
+                        <div class="footer-links">
+                            <a href="shop.html?category=sunscreen">Sunscreen</a>
+                            <a href="shop.html?category=moisturiser">Moisturiser</a>
+                            <a href="shop.html?category=makeup">Makeup</a>
+                            <a href="shop.html?category=cleanzer">Cleanser</a>
+                        </div>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Quick Links</h4>
+                        <div class="footer-links">
+                            <a href="index.html">Home</a>
+                            <a href="shop.html">Shop All</a>
+                            <a href="about.html">About Us</a>
+                            <a href="contact.html">Contact</a>
+                        </div>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Contact Info</h4>
+                        <div class="footer-contact-list">
+                            <div><i class="fas fa-map-marker-alt"></i> Plot No. 12, Ground Floor, Lokhandwala Complex, Andheri West, Mumbai, Maharashtra 400053</div>
+                            <div><i class="fas fa-phone-alt"></i> +91 22 5550 1990</div>
+                            <div><i class="fas fa-envelope"></i> hello@glamor.in</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2026 Glamor Beauty. All rights reserved.</p>
+                    <p style="font-size: 0.7rem; opacity: 0.7;">Formulated with natural organic ingredients. Cruelty-free & eco-conscious packaging.</p>
+                </div>
+            </footer>
+        </div>
+
+    </div>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav class="bottom-nav">
+        <div class="nav-item" data-tab="home">
+            <i class="fas fa-home"></i>
+        </div>
+        <div class="nav-item" data-tab="search">
+            <i class="fas fa-search"></i>
+        </div>
+        <div class="nav-item" data-tab="heart" id="wishlist-toggle-mobile" style="position: relative;">
+            <i class="fas fa-heart"></i>
+            <span class="wishlist-badge" id="wishlist-count-mobile" style="top: 2px; right: 6px; display: none;">0</span>
+        </div>
+        <div class="nav-item" data-tab="user">
+            <i class="fas fa-user"></i>
+        </div>
+    </nav>
+
+    <!-- Side Menu Drawer (Mobile) -->
+    <div class="menu-drawer-overlay" id="menu-overlay"></div>
+    <div class="menu-drawer" id="menu-drawer">
+        <div class="menu-drawer-header">
+            <h3>Menu</h3>
+            <button class="close-menu-btn" id="close-menu"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="menu-drawer-links">
+            <a href="index.html" class="menu-link">Home</a>
+            <a href="shop.html" class="menu-link">Shop</a>
+            <a href="about.html" class="menu-link">About</a>
+            <a href="contact.html" class="menu-link active">Contact</a>
+        </div>
+    </div>
+
+    <!-- Shopping Cart Drawer -->
+    <div class="cart-drawer-overlay" id="cart-overlay"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-drawer-header">
+            <h3>Your Bag</h3>
+            <button class="close-cart-btn" id="close-cart"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-drawer-items" id="cart-items">
+            <!-- Dynamic Cart Items will be generated here -->
+        </div>
+        <div class="cart-drawer-footer">
+            <div class="cart-subtotal">
+                <span>Subtotal</span>
+                <span id="cart-subtotal-val">$0.00</span>
+            </div>
+            <button class="checkout-btn" id="checkout-btn">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <!-- Wishlist Drawer -->
+    <div class="wishlist-drawer-overlay" id="wishlist-overlay"></div>
+    <div class="wishlist-drawer" id="wishlist-drawer">
+        <div class="wishlist-drawer-header">
+            <h3>Your Wishlist</h3>
+            <button class="close-wishlist-btn" id="close-wishlist"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="wishlist-drawer-items" id="wishlist-items">
+            <!-- Dynamic Wishlist Items will be generated here -->
+        </div>
+    </div>
+
+    <!-- Product Detail Modal -->
+    <div class="modal-overlay" id="product-modal">
+        <div class="modal-content" id="modal-content-container">
+            <!-- Rendered Dynamically in script.js -->
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to Top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Toast Notification for Adding to Cart -->
+    <div class="toast-notification" id="toast-notification">Added to bag!</div>
+
+    <!-- Link to Interactivity Logic (ES Module) -->
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>
